@@ -18,4 +18,4 @@ To get the full pipeline working, you need two components:
 1.  **The Blender Extension:** The command center where you configure and export your assets.
 2.  **The Godot Plugin:** The receiver that translates Nexus metadata into native Godot nodes.
 
-👉 **Start here:** [Installation Guide](Blender---Installation)
+👉 **Start here:** [Installation Guide](Blender-‐-Installation)
